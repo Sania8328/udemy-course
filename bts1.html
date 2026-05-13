@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="container mt-3">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+        <!-- Brand -->
+        <a class="navbar-brand" href="#"> MySite </a>
+
+        <!-- Navbar Links -->
+        <div class="navbar-nav">
+          <a href="#" class="nav-link"> Home </a>
+
+          <a href="#" class="nav-link"> About </a>
+
+          <!-- Dropdown -->
+          <div class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle"data-bs-toggle="dropdown"> Services</a>
+
+            <!-- Dropdown Menu -->
+            <ul class="dropdown-menu">
+              <li>
+                <a href="#" class="dropdown-item"> CSE </a>
+              </li>
+
+              <li>
+                <a href="#" class="dropdown-item"> EEE </a>
+              </li>
+
+              <li>
+                <a href="#" class="dropdown-item"> ECE </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
